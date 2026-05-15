@@ -1,0 +1,13 @@
+streamlit
+python-dotenv
+PyPDF2
+google-generativeai
+
+langchain # core framworks
+langchain-huggingface # connect hugging face models 
+faiss-cpu # fast Vectir database to store embedded data
+langchain-community # community contributed connectors, tools, agents, etc.
+langchain-text-splitters # text splitters to split documents into smaller chunks for better processing
+sentence-transformers # pre-trained models for embedding generation, which can be used with FAISS for efficient similarity search
+langchain-core # documents, chains, agents, memory, prompts, output parsers, callbacks, etc.
+
